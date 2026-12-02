@@ -16,6 +16,7 @@ hl.monitor({
 	position = "2560x0",
 	scale = 1,
 	vrr = 1,
-	bitdepth = 10,
+	-- TODO: Ensure the monitor supports it, otherwise no need for that?
+	-- bitdepth = 10,
 	-- cm = "wide",
 })
